@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header h1 {
+            float: left;
+        }
+
+        nav {
+            float: right;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #00adb5;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: #00adb5;
+            color: #fff;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 0;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Skills */
+        .skills span {
+            display: inline-block;
+            background: #00adb5;
+            color: #fff;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            margin-top: 20px;
+        }
+
+        @media(max-width: 768px) {
+            header h1, nav {
+                float: none;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Deki</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Hello, I'm Deki 👋</h2>
+        <p>A passionate web developer</p>
+    </div>
+</section>
+
+<section id="about" class="container">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+           I am Deki, a passionate and motivated programmer with a strong interest in software development and problem-solving. I have a solid foundation in C programming, data structures, and basic algorithms, along with hands-on experience in HTML, CSS, and basic JavaScript for web development. I enjoy solving coding problems, improving my logical thinking, and building simple yet effective applications. I am also familiar with debugging techniques, responsive design, and version control using Git and GitHub at a basic level. As a quick learner with strong analytical skills, I am continuously working to improve my knowledge and adapt to new technologies. My goal is to become a skilled software developer and contribute to real-world projects while growing professionally.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="container">
+    <h2>Skills</h2>
+    <div class="card skills">
+        <span>C Programming</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript (Basic)</span>
+    </div>
+</section>
+
+<section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Dynamic Array in C</h3>
+        <p>Implemented dynamic memory allocation using malloc and pointers.</p>
+    </div>
+    <div class="card">
+        <h3>Quiz App</h3>
+        <p>Created a simple quiz using HTML, CSS, and JavaScript.</p>
+    </div>
+</section>
+
+<section id="contact" class="container">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: dekay127@email.com</p>
+        <p>Phone: +91 7002674864</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Deki | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
